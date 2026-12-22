@@ -114,11 +114,11 @@ fun_fact: "I treat infrastructure like code — versioned, tested, and reviewed.
 ---
  
 ## 📊 Activity Graph
- 
+
 <div align="center">
- 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Rushi6402&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00D9FF&line=FF9900&point=ffffff)](https://github.com/ashutosh00710/github-readme-activity-graph)
- 
+
+![Contribution snake](https://raw.githubusercontent.com/Rushi6402/Rushi6402/output/snake.svg)
+
 </div>
  
 ---
