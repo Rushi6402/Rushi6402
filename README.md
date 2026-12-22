@@ -1,8 +1,5 @@
 <div align="center">
  
-<!-- Animated Banner 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Your%20Name&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=35&desc=DevOps%20Engineer%20%7C%20AWS%20Architect%20%7C%20Cloud%20Craftsman&descAlignY=55&descSize=18" width="100%" />  -->
- 
 <!-- Typing Animation -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=Automating+the+world%2C+one+pipeline+at+a+time+%F0%9F%9A%80;Building+resilient+cloud+infrastructure+%E2%98%81%EF%B8%8F;Infrastructure+as+Code+enthusiast+%F0%9F%8F%97%EF%B8%8F;CI%2FCD+%7C+Kubernetes+%7C+Terraform+%7C+AWS)](https://git.io/typing-svg) 
  
@@ -18,7 +15,7 @@
  
 ```yaml
 name: "Rushikesh Patil"
-role: " DevOps / Cloud Engineer"
+role: "DevOps / Cloud Engineer"
 location: "Pune, India 🌍"
  
  
@@ -94,30 +91,25 @@ fun_fact: "I treat infrastructure like code — versioned, tested, and reviewed.
  
 <div align="center">
  
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117&title_color=00D9FF&icon_color=FF9900&text_color=ffffff" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=FF9900&currStreakLabel=00D9FF" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=Rushi6402&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117&title_color=00D9FF&icon_color=FF9900&text_color=ffffff" width="48%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Rushi6402&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=FF9900&currStreakLabel=00D9FF" width="48%" />
  
 <br/>
  
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=ffffff" width="40%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rushi6402&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=ffffff" width="40%" />
  
 </div>
  
  
 ## 🚀 Featured Projects
  
-<div align="center">
- 
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_REPO_1&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=ffffff)](https://github.com/YOUR_USERNAME/YOUR_REPO_1)
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_REPO_2&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=ffffff)](https://github.com/YOUR_USERNAME/YOUR_REPO_2)
- 
-</div>
- 
-### 🔥 Notable Work
-- **[Terraform AWS Modules](https://github.com/YOUR_USERNAME/YOUR_REPO)** — Production-grade reusable Terraform modules for VPC, EKS, RDS & more
-- **[K8s GitOps Platform](https://github.com/YOUR_USERNAME/YOUR_REPO)** — ArgoCD-based GitOps setup with Helm & Kustomize
-- **[AWS Cost Optimizer](https://github.com/YOUR_USERNAME/YOUR_REPO)** — Lambda-powered auto-tagging and idle resource cleanup
-- **[CI/CD Templates](https://github.com/YOUR_USERNAME/YOUR_REPO)** — Reusable GitHub Actions workflows for multi-env deployments
+| Project | What it does | Stack |
+|---|---|---|
+| **[SentinelOps](https://github.com/Rushi6402/sentinelops)** | Self-healing platform: bad releases are caught by metrics, rolled back and logged as incidents | Terraform, kind, ArgoCD, Argo Rollouts, Prometheus, Grafana, Loki |
+| **[DevSecOps Auto Pipeline](https://github.com/Rushi6402/DevSecOps-Auto-Pipeline)** | Only scanned, signed and verified images reach production, with metric-gated canaries | GitHub Actions, Trivy, Cosign, Kyverno, ArgoCD |
+| **[Hybrid Cloud BGP VPN](https://github.com/Rushi6402/hybrid-cloud-bgp-vpn)** | Simulated on-prem to cloud link with dual tunnels and automatic BGP failover | WireGuard, FRR, Ansible, Docker |
+| **[AWS Cloud Guardian](https://github.com/Rushi6402/aws-cloud-guardian)** | Serverless health checks, dashboards and email alerts for EC2, RDS and Lambda | Lambda, CloudWatch, EventBridge, SNS, Terraform |
+| **[Rainfall Prediction](https://github.com/Rushi6402/Rainfall-Prediction-Using-machine-learning)** | Next-day rain prediction for Indian cities with a robustness study and web app | Python, machine learning, Streamlit |
  
 ---
  
@@ -125,7 +117,7 @@ fun_fact: "I treat infrastructure like code — versioned, tested, and reviewed.
  
 <div align="center">
  
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00D9FF&line=FF9900&point=ffffff)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Rushi6402&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00D9FF&line=FF9900&point=ffffff)](https://github.com/ashutosh00710/github-readme-activity-graph)
  
 </div>
  
@@ -135,11 +127,8 @@ fun_fact: "I treat infrastructure like code — versioned, tested, and reviewed.
  
 <div align="center">
  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_PROFILE)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://yourwebsite.com)
-[![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/YOUR_PROFILE)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@YOUR_PROFILE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rushikeshpatil858)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rushipatil8582@gmail.com)
  
 </div>
  
@@ -148,7 +137,7 @@ fun_fact: "I treat infrastructure like code — versioned, tested, and reviewed.
 <div align="center">
  
 <!-- Visitor Counter -->
-![Visitor Count](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=00D9FF&style=for-the-badge)
+![Visitor Count](https://komarev.com/ghpvc/?username=Rushi6402&label=Profile%20Views&color=00D9FF&style=for-the-badge)
  
 <!-- Footer Wave -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" />
@@ -156,4 +145,5 @@ fun_fact: "I treat infrastructure like code — versioned, tested, and reviewed.
 *"Automate the boring stuff. Build the resilient stuff. Monitor everything."* 🚀
  
 </div>
+ 
  
