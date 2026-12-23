@@ -46,7 +46,7 @@ fun_fact: "I treat infrastructure like code — versioned, tested, and reviewed.
 | **Storage** | S3, EBS, EFS, Glacier |
 | **Databases** | RDS, Aurora, DynamoDB, ElastiCache |
 | **Security** | IAM, KMS, Secrets Manager, WAF, GuardDuty |
-| **Monitoring** | CloudWatch, X-Ray, CloudTrail |
+| **Monitoring** | CloudWatch,  CloudTrail |
 | **IaC & DevOps** | CloudFormation, CDK, CodePipeline, CodeBuild |
  
 </div>
